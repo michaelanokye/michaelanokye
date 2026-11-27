@@ -1,3 +1,69 @@
-## Hi there 👋
+## Hello, I'm Michael Anokye
 
-R-based analysis of 25 traits measured across 16 annual and perennial Hordeum species (41 accessions), including barley, grown over three seasons in a common-garden experiment. Using a phylogenetic framework, I (i) identified traits distinguishing independently evolved annual and perennial lineages and (ii) examined how life-history strategy relates to variation in climate niches.
+I am a plant ecophysiologist with a PhD from Heinrich Heine University Düsseldorf, Germany, where I conducted my doctoral research at the Institute of Plant Genetics under the supervision of Prof. Dr. Maria von Korff. Following my PhD in September 2025, I worked as a Postdoctoral Researcher until September 2026.
+
+My research investigates how plant physiological function and functional traits drive ecological diversification and adaptation to heterogeneous environments. I integrate physiological, ecological and evolutionary perspectives to understand growth and developmental trade-offs, trait–environment interactions, and plant responses to abiotic stress.
+
+## Research Interests
+
+Plant functional ecology and evolutionary ecology
+
+Plant physiology and ecophysiological adaptation
+
+Functional traits and trait syndromes
+
+Annual–perennial life history transitions
+
+Plant responses to drought and other abiotic stresses
+
+Trait–environment relationships and climatic niche variation
+
+Crop physiology, stress phenotyping and perennial cereal development
+
+Plant adaptation and ecological diversification
+
+## Research Experience
+
+Evolutionary and Functional Ecology of Hordeum
+
+My doctoral research investigated the evolution of functional trait syndromes associated with annual and perennial life histories across the Hordeum phylogeny. I worked with 41 genebank accessions (including barley) representing 16 species, measuring 25 functional traits and analysing leaf and seed ionomes in a three-year common-garden experiment.
+
+## Crop Physiology and Stress Phenotyping
+
+I have experience in maize and barley phenotyping under contrasting environmental conditions, including drought/water-deficit experiments. My work involved measurements of photosynthesis, stomatal conductance, stomatal density, chlorophyll content, and shoot and root development.
+
+## Field Experiments and Environmental Adaptation
+
+I have contributed to reciprocal-transplant experiments investigating maize adaptation across contrasting highland and lowland environments in Mexico, with a focus on phosphorus availability and trait–environment interactions.
+
+## Computational and Quantitative Skills
+
+Programming: R
+
+## Statistical modelling and analysis:
+
+Bayesian statistical modelling
+
+Generalized additive mixed models (GAMMs)
+
+Machine learning (Random forest)
+
+Principal component analysis (PCA)
+
+Redundancy analysis (RDA)
+
+Trait hypervolume analysis
+
+Phylogenetic comparative analysis
+
+Climate niche modelling and model selection
+
+Data integration: Georeferenced occurrence records, climatic datasets, land-cover data, functional traits and experimental datasets.
+
+## Selected Research Projects
+
+Repositories on this profile showcase reproducible R workflows for plant functional trait analysis, phylogenetic comparative methods, and ecological data analysis.
+
+## Research and Collaboration
+
+I am interested in research opportunities and collaborations in plant functional ecology, plant physiology, evolutionary ecology, crop adaptation and quantitative ecology.
