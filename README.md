@@ -4,6 +4,12 @@ I am a plant ecophysiologist with doctoral training from Heinrich Heine Universi
 
 My research centers on how plant physiological function and functional traits drive ecological diversification and adaptation to heterogeneous environments. I integrate physiological, ecological and evolutionary perspectives to understand growth and developmental trade-offs, trait–environment interactions, and plant responses to abiotic stress.
 
+My PhD research focused on identifying traits and trait combinations that consistently distinguish distantly related annual from perennial lineages within the *Hordeum* phylogeny. In particular, I investigated whether, and to what extent, parallel trait syndromes have evolved during repeated transitions between annual and perennial life histories in the *Hordeum* genus. I further investigated how life history variation relates to climatic niche variation and whether specific traits are associated with climatic variation in this context. 
+
+To address these questions, I sampled and grew 41 genebank accessions representing 16 annual and perennial *Hordeum* species, including cultivated barley, and measured 25 functional traits complemented by analysis of the leaf and seed ionomes in a common-garden experiment conducted over three years. I analysed these data within a phylogenetic framework, using an improved accession-based *Hordeum* phylogeny to account for evolutionary relatedness. 
+
+This work advances our understanding of the functional traits and climatic adaptations underlying perennial persistence and annual resource-use strategies, providing fundamental insights relevant to effort to develop perennial cereal crops. This work resulted in two first-author manuscripts, one currently under review and the other in preparation.
+
 ## Research Interests
 
 Plant functional ecology and evolutionary ecology
