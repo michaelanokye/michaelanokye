@@ -1,8 +1,8 @@
 ## Welcome
 
-I am a plant ecophysiologist with a PhD from Heinrich Heine University Düsseldorf, Germany, where I conducted my doctoral research at the Institute of Plant Genetics under the supervision of Prof. Dr. Maria von Korff. Following my PhD in September 2025, I worked as a Postdoctoral Researcher until September 2026.
+I am a plant ecophysiologist with doctoral training from Heinrich Heine University Düsseldorf (HHU), Germany. I completed my PhD research at the Institute of Plant Genetics under the supervision of Prof. Dr. Maria von Korff in September 2025. After my PhD, I continued working in the same research group at HHU as a Postdoctoral Researcher until September 2026.
 
-My research investigates how plant physiological function and functional traits drive ecological diversification and adaptation to heterogeneous environments. I integrate physiological, ecological and evolutionary perspectives to understand growth and developmental trade-offs, trait–environment interactions, and plant responses to abiotic stress.
+My research centers on how plant physiological function and functional traits drive ecological diversification and adaptation to heterogeneous environments. I integrate physiological, ecological and evolutionary perspectives to understand growth and developmental trade-offs, trait–environment interactions, and plant responses to abiotic stress.
 
 ## Research Interests
 
