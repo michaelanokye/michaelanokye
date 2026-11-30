@@ -24,17 +24,17 @@ Plant adaptation and ecological diversification
 
 ## Research Experience
 
-Evolutionary and Functional Ecology of Hordeum
+# Evolutionary and Functional Ecology of Hordeum
 
-My doctoral research investigated the evolution of functional trait syndromes associated with annual and perennial life histories across the Hordeum phylogeny. I worked with 41 genebank accessions (including barley) representing 16 species, measuring 25 functional traits and analysing leaf and seed ionomes in a three-year common-garden experiment.
+My doctoral research focused on the evolution of functional trait syndromes associated with annual and perennial life histories across the *Hordeum* phylogeny. I worked with 41 genebank accessions (including barley) representing 16 species, measuring 25 functional traits and analysing leaf and seed ionomes in a three-year common-garden experiment.
 
 ## Crop Physiology and Stress Phenotyping
 
-I have experience in maize and barley phenotyping under contrasting environmental conditions, including drought/water-deficit experiments. My work involved measurements of photosynthesis, stomatal conductance, stomatal density, chlorophyll content, and shoot and root development.
+I have experience in maize and barley phenotyping under contrasting environmental conditions, including control and drought/water-deficit; and nutrient sufficient/deprived experiments. I have practical experience using high-throughput phenotyping tools including PlantEye, LI-COR, MultispeQ and Rhizotrons. 
 
 ## Field Experiments and Environmental Adaptation
 
-I have contributed to reciprocal-transplant experiments investigating maize adaptation across contrasting highland and lowland environments in Mexico, with a focus on phosphorus availability and trait–environment interactions.
+I have contributed to reciprocal-transplant experiments investigating maize adaptation across contrasting highland and lowland environments in Mexico, with a focus on phosphorus availability and trait–environment interactions. I have practical experience conducting controlled crosses in maize under field conditions. 
 
 ## Computational and Quantitative Skills
 
@@ -62,7 +62,7 @@ Data integration: Georeferenced occurrence records, climatic datasets, land-cove
 
 ## Selected Research Projects
 
-Repositories on this profile showcase reproducible R workflows for plant functional trait analysis, phylogenetic comparative methods, and ecological data analysis.
+Repository on this profile showcase reproducible R workflows for plant functional trait analysis, phylogenetic comparative methods, and ecological data analysis.
 
 ## Research and Collaboration
 
