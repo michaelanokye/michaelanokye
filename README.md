@@ -10,6 +10,8 @@ To address these questions, I sampled and grew 41 genebank accessions representi
 
 This work advances our understanding of the functional traits and climatic adaptations underlying perennial persistence and annual resource-use strategies, providing fundamental insights relevant to effort to develop perennial cereal crops. This work resulted in two first-author manuscripts, one currently under review and the other in preparation.
 
+I bring strong quantitative and computational skills for analysing, and interpreting complex experimental datasets. I have practical experience handling large datasets in R and and have applied Bayesian statistical modelling, machine-learning methods, and multivariate analyses, including generalized additive mixed models (GAMMs), random forests, principal component analysis (PCA), trait hypervolume analysis, and redundancy analysis (RDA). In particular, during my PhD, I integrated georeferenced species-occurrence records with climatic and land-cover datasets to investigate environmental associations with plant life history strategies (annual and perennial) and functional trait variation. I used Bayesian GAMMs to examine seasonal patterns and interannual variability in temperature and precipitation, climate niche modelling and model selection to identify relevant climatic predictors, and partial RDA to quantify climate-associated variation in multivariate plant traits while accounting for phylogenetic relationships.
+
 ## Research Interests
 
 Plant functional ecology and evolutionary ecology
